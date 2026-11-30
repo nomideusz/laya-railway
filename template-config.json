@@ -10,7 +10,7 @@
     "restartPolicyMaxRetries": 10
    },
    "source": {
-    "image": "ghcr.io/two-workspaces/laya:afd051d"
+    "image": "ghcr.io/two-workspaces/laya:1be1e3e"
    },
    "variables": {
     "LAYA_API_KEY": {
